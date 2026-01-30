@@ -1,0 +1,47 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+tmp/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Server (Python/FastAPI)
+server/__pycache__/
+server/*.pyc
+server/venv/
+server/env/
+server/.pytest_cache/
+server/app/models/*.h5
+server/app/models/*.pkl
+
+# Web Dashboard (React/Vite)
+web-dashboard/node_modules/
+web-dashboard/dist/
+web-dashboard/build/
+web-dashboard/coverage/
+web-dashboard/.npm/
+web-dashboard/*.log
+
+# Mobile App (React Native/Expo)
+MySmartHome/node_modules/
+MySmartHome/.expo/
+MySmartHome/web-build/
+MySmartHome/dist/
+MySmartHome/.open-graph-image/
+MySmartHome/*.log
+
+# ESP32 Firmware (PlatformIO)
+esp32-air-quality/.pio/
+esp32-air-quality/.vscode/
+esp32-air-quality/compile_commands.json
